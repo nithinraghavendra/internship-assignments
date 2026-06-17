@@ -1,0 +1,20 @@
+Spam Classifier Thinking
+🧠 1. Features (What the model looks at)
+Presence of spam keywords (e.g., “free”, “win”, “offer”)
+Number of links in the message
+Use of capital letters (e.g., “URGENT!!!”)
+Sender information (unknown or suspicious sender)
+Message length and unusual formatting
+Frequency of special characters (!, $, %)
+📊 2. Data Needed
+A dataset of emails/messages labeled as Spam or Not Spam
+Text content of messages
+Metadata like sender, time, subject
+Large and diverse dataset for better accuracy
+⚠️ 3. Possible Mistakes (Errors)
+False Positive: Normal message marked as spam
+(e.g., a genuine offer email)
+False Negative: Spam message not detected
+(e.g., cleverly written spam without obvious keywords)
+Model may fail with new or evolving spam patterns
+Biased data can reduce accuracy

@@ -1,0 +1,7 @@
+Rules (How it works)
+If Weather = Sunny
+If Humidity = High → Do NOT play
+If Humidity = Normal → Play
+If Weather = Rainy
+If Windy = Yes → Do NOT play
+If Windy = No → Play

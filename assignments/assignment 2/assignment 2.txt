@@ -1,0 +1,21 @@
+10 Real-Life AI Applications (with ML working behind them)
+Google Search (Google)
+Uses ML to rank results based on relevance, user behavior, and keywords using models trained on massive search data.
+YouTube Recommendations (YouTube)
+ML analyzes watch history, likes, and time spent to suggest videos using recommendation algorithms.
+Netflix Suggestions (Netflix)
+Uses collaborative filtering to recommend shows based on similar users’ preferences and viewing patterns.
+Google Maps Navigation (Google Maps)
+ML predicts traffic and fastest routes using real-time data and historical travel patterns.
+Email Spam Filter (Gmail)
+Uses classification models to detect spam based on keywords, sender behavior, and past data.
+Voice Assistants (Google Assistant, Siri)
+ML models process speech (speech recognition) and understand intent using NLP techniques.
+Face Unlock (Smartphones)
+Uses computer vision models trained on facial features to recognize and authenticate users.
+Instagram Feed (Instagram)
+ML ranks posts based on your interactions (likes, comments, shares) to show personalized content.
+Online Shopping (Amazon)
+Uses recommendation systems to suggest products based on browsing history and purchase patterns.
+Keyboard Autocorrect & Suggestions (Gboard)
+ML predicts next words using language models trained on large text datasets.

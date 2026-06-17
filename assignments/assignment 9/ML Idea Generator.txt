@@ -1,0 +1,21 @@
+ML Idea Generator
+1. College – Student Performance Prediction
+Input: Attendance, assignment marks, study hours, internal scores
+Output: Predicted final grade (A/B/C/Fail)
+Helps identify weak students early
+2. Healthcare – Disease Prediction System
+Input: Symptoms, age, medical history, test results
+Output: Probability of disease (e.g., diabetes risk %)
+Helps in early diagnosis and prevention
+3. Shopping – Product Recommendation System
+Input: User browsing history, past purchases, ratings
+Output: Recommended product list
+Improves user experience and increases sales
+4. College Transport – Smart Bus Routing
+Input: Student locations, timings, traffic data
+Output: Optimized bus routes and schedules
+Saves time and fuel
+5. Food Ordering – Demand Prediction
+Input: Time, weather, past orders, location
+Output: Predicted demand for food items
+Helps restaurants manage stock and delivery

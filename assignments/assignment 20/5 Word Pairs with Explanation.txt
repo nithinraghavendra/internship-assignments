@@ -1,0 +1,11 @@
+5 Word Pairs with Explanation
+Car – Automobile
+Both refer to the same type of vehicle → high similarity (synonyms)
+Happy – Joyful
+Both express a positive emotional state → very similar meaning
+Teacher – Professor
+Both are related to teaching, but used in different contexts → moderate similarity
+Dog – Animal
+Dog is a type of animal → hierarchical similarity (category relationship)
+Hot – Cold
+Opposites in meaning → low similarity (antonyms)
